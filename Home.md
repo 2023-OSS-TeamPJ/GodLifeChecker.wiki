@@ -25,7 +25,7 @@ Welcome to the GodLifeChecker wiki!
 
 ## 사용자 메뉴얼)
 
-https://github.com/2023-OSS-TeamPJ/GodLifeChecker/blob/main/screenshots/%EC%8B%A4%ED%96%89.png
+![메뉴](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/blob/main/screenshots/%EC%8B%A4%ED%96%89.png)
 
  - 1번메뉴를 눌러 자신만의 기준을 정해보세요!
 
