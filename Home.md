@@ -25,7 +25,9 @@ Welcome to the GodLifeChecker wiki!
 
 ## 사용자 메뉴얼)
 
- - 첫번째 : 1번을 눌러 자신만의 기준을 정해보세요!
+https://github.com/2023-OSS-TeamPJ/GodLifeChecker/blob/main/screenshots/%EC%8B%A4%ED%96%89.png
+
+ - 1번메뉴를 눌러 자신만의 기준을 정해보세요!
 
             1번을 누르시면 기준을 설정하실수 있는데 만약 틀리신 경우 다시 1을 누르시게 되면 수정을 하실수 있습니다.
 
