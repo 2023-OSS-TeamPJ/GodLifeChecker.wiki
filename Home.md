@@ -30,8 +30,9 @@ Welcome to the GodLifeChecker wiki!
  - 1번메뉴를 눌러 자신만의 기준을 정해보세요!
 
             1번을 누르시면 기준을 설정하실수 있는데 만약 틀리신 경우 다시 1을 누르시게 되면 수정을 하실수 있습니다.
+![기준](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/blob/main/screenshots/%EA%B8%B0%EC%A4%80%EC%84%A4%EC%A0%95.png)
 
- - 두번째 : 2번을 눌러 일일 달성량을 적어보세요!
+ - 2번메뉴를 눌러 일일 달성량을 적어보세요!
 
             자신이 오늘 하루 얼마나 하셨는지 적어보세요 만약 하나라도 절반이상 달성하지 못하면 박한 평가가 나올것입니다. 최대한 노력하세요!
 
