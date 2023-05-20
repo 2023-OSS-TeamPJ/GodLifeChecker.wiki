@@ -44,6 +44,7 @@ Welcome to the GodLifeChecker wiki!
  - 다섯번째 : 5번을 눌러 값을 다시 확인하세요!
 
               원하는 날짜의 값을 확인할 수 있습니다.
+![5번](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/blob/main/screenshots/%EB%8D%B0%EC%9D%B4%ED%84%B0%20%ED%99%95%EC%9D%B8.png)
 
  - 여섯번째 : 6번을 눌러 갓생을 확인해 보세요!
 
