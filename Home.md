@@ -24,7 +24,7 @@ Welcome to the GodLifeChecker wiki!
 
 ## 목차  
  0. [Home](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/wiki)  
- 1. [서비스 소개](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C)  
+ 1. [서비스 설명](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%84%A4%EB%AA%85)  
  2. [사용자 메뉴얼](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/wiki/%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%A9%94%EB%89%B4%EC%96%BC)  
  3. [개발일지](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)  
  4. [함수 설명](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/wiki/%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85)  
