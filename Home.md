@@ -3,7 +3,7 @@ Welcome to the GodLifeChecker wiki!
 # **갓생체커**
 
 ## 서비스 소개)
-
+<img src = "/img/businessman.jpg">  
 > 어제의 당신보다 나아지고픈 오늘의 당신을 위한 기능,  갓생체커 
 
 <br>
