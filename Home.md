@@ -92,5 +92,5 @@ Welcome to the GodLifeChecker wiki!
 
 ---
 
-### 이성민
+### 👨🏻‍💻이성민
 전공: 한동대학교 전산심화전공
