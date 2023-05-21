@@ -1,6 +1,6 @@
 Welcome to the GodLifeChecker wiki!
 
-# **갓생체커**
+# **GodLifeChecker**
 
 ## 서비스 소개)
 ![businessman](https://github.com/2023-OSS-TeamPJ/GodLifeChecker/assets/95361587/bdf787ec-8748-4da8-8ed2-29b67a7bf3e1)
