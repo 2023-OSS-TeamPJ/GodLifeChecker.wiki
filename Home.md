@@ -21,3 +21,8 @@ Welcome to the GodLifeChecker wiki!
 일주일 단위의 평가도 제공하여 평균적으로 얼마나 진취적으로 시간을 보냈는지 확인할 수도 있죠
 
 물론 기준이 생각보다 낮거나 혹은 높다면 언제든지 변경할 수 있습니다
+
+
+##목차
+0. [Home] (https://github.com/2023-OSS-TeamPJ/GodLifeChecker/wiki)
+1. [개발일지] (https://github.com/2023-OSS-TeamPJ/GodLifeChecker/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
