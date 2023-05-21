@@ -88,7 +88,7 @@ Welcome to the GodLifeChecker wiki!
 
 ### 🧑🏻‍💻이다빈
 전공: 한동대학교 컴퓨터공학, 전자공학 전공
-담당함수: main.c, deleteDailyData, updateDailyData, showDailyData, refreshEvaluation
+담당함수: main.c, addDailyData, deleteDailyData, updateDailyData, showDailyData, refreshEvaluation
 
 ---
 
